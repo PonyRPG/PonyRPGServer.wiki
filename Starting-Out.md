@@ -50,4 +50,21 @@ cmake -DUSE_SQLITE=On -DCMAKE_BUILD_TYPE=Debug ..
 make
 ```
 
+##Alternate Compilation Methods##
+
+TODO: If someone ends up not using the command line, write your experience here.
+
+#Configuration#
+After compilation, there are a few things that must be done in order for the server to run.
+
+##Create the Configuration File##
+
+The server relies on a `config.lua` file for configuration and will refuse to start without it. A default `config.lua.dist` is provided in the root of the repository. The best strategy is to copy this config file into the `build/bin` directory after compilation and then edit *that* local copy to your own needs. Do not edit the default file for settings local to your environment.
+
+##Build the Database##
+
+
+
+
+
 
